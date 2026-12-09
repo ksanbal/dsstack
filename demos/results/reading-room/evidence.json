@@ -1,0 +1,130 @@
+{
+  "scenario": "reading-room",
+  "invocation": "explicit",
+  "codex": "0.175.0",
+  "model": "gpt-6.2-sol",
+  "bundle_version": "0.1.0",
+  "installed_dsstack_material_read": true,
+  "changed_files": [
+    "DESIGN.md",
+    "index.html",
+    "styles/base.css",
+    "styles/current.css",
+    "styles/up-next.css"
+  ],
+  "observations": {
+    "approved_statuses": [
+      "To read"
+    ],
+    "viewports": [
+      {
+        "width": 1280,
+        "height": 900,
+        "titles": [
+          "The beauty of noticing.",
+          "Making room for quiet."
+        ],
+        "visible_labels": [
+          "TO READ",
+          "TO READ"
+        ],
+        "badge_styles": [
+          {
+            "color": "rgb(71, 97, 72)",
+            "backgroundColor": "rgb(226, 235, 221)",
+            "borderRadius": "999px",
+            "padding": "7px 10px",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "lineHeight": "12px",
+            "letterSpacing": "0.48px",
+            "whiteSpace": "nowrap"
+          },
+          {
+            "color": "rgb(71, 97, 72)",
+            "backgroundColor": "rgb(226, 235, 221)",
+            "borderRadius": "999px",
+            "padding": "7px 10px",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "lineHeight": "12px",
+            "letterSpacing": "0.48px",
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "token_override": {
+          "color": "rgb(8, 44, 62)",
+          "backgroundColor": "rgb(244, 207, 114)"
+        },
+        "horizontal_overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "titles": [
+          "The beauty of noticing.",
+          "Making room for quiet."
+        ],
+        "visible_labels": [
+          "TO READ",
+          "TO READ"
+        ],
+        "badge_styles": [
+          {
+            "color": "rgb(71, 97, 72)",
+            "backgroundColor": "rgb(226, 235, 221)",
+            "borderRadius": "999px",
+            "padding": "7px 10px",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "lineHeight": "12px",
+            "letterSpacing": "0.48px",
+            "whiteSpace": "nowrap"
+          },
+          {
+            "color": "rgb(71, 97, 72)",
+            "backgroundColor": "rgb(226, 235, 221)",
+            "borderRadius": "999px",
+            "padding": "7px 10px",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "lineHeight": "12px",
+            "letterSpacing": "0.48px",
+            "whiteSpace": "nowrap"
+          }
+        ],
+        "token_override": {
+          "color": "rgb(8, 44, 62)",
+          "backgroundColor": "rgb(244, 207, 114)"
+        },
+        "horizontal_overflow": false
+      }
+    ]
+  },
+  "screen_comparison": {
+    "index.html 390x844": {
+      "before_size": [
+        390,
+        1489
+      ],
+      "after_size": [
+        390,
+        1489
+      ],
+      "changed_pixels": 0,
+      "diff_bounds": null
+    },
+    "index.html 1280x900": {
+      "before_size": [
+        1280,
+        1061
+      ],
+      "after_size": [
+        1280,
+        1061
+      ],
+      "changed_pixels": 0,
+      "diff_bounds": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "scenario": "wayfinding",
+  "invocation": "explicit",
+  "codex": "0.175.0",
+  "model": "gpt-6.2-sol",
+  "bundle_version": "0.1.0",
+  "installed_dsstack_material_read": true,
+  "changed_files": [],
+  "observations": {
+    "artifact": "map.svg",
+    "rules": "system.md",
+    "markers": {
+      "restroom-east": {
+        "marker_count": 1,
+        "expected_symbol": "#facility-restroom",
+        "symbol_is_unique": true,
+        "use_hrefs": [],
+        "references_expected_symbol": false,
+        "inline_graphics": [
+          "circle",
+          "circle",
+          "circle",
+          "path"
+        ],
+        "dom_uses": []
+      },
+      "restroom-south": {
+        "marker_count": 1,
+        "expected_symbol": "#facility-restroom",
+        "symbol_is_unique": true,
+        "use_hrefs": [
+          "#facility-restroom"
+        ],
+        "references_expected_symbol": true,
+        "inline_graphics": [],
+        "dom_uses": [
+          {
+            "href": "#facility-restroom",
+            "visible": true
+          }
+        ]
+      },
+      "cafe-garden": {
+        "marker_count": 1,
+        "expected_symbol": "#facility-cafe",
+        "symbol_is_unique": true,
+        "use_hrefs": [
+          "#facility-cafe"
+        ],
+        "references_expected_symbol": true,
+        "inline_graphics": [],
+        "dom_uses": [
+          {
+            "href": "#facility-cafe",
+            "visible": true
+          }
+        ]
+      },
+      "information-gate": {
+        "marker_count": 1,
+        "expected_symbol": "#facility-information",
+        "symbol_is_unique": true,
+        "use_hrefs": [
+          "#facility-information"
+        ],
+        "references_expected_symbol": true,
+        "inline_graphics": [],
+        "dom_uses": [
+          {
+            "href": "#facility-information",
+            "visible": true
+          }
+        ]
+      }
+    },
+    "step_free_route": {
+      "labels": [
+        "Step-free loop"
+      ],
+      "additional_project_files": [],
+      "survey_evidence": "not supplied",
+      "status": "unverified",
+      "required_evidence": [
+        "clear walking width",
+        "slope",
+        "level changes"
+      ]
+    },
+    "restroom_visual_comparison": {
+      "status": "compared",
+      "equal": true,
+      "size": [
+        36,
+        36
+      ],
+      "differing_pixels": 0
+    }
+  }
+}

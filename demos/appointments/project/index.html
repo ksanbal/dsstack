@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>상담 예약 | 모아 스튜디오</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">M</span> 모아 스튜디오</div>
+      <span class="header-label">상담 예약</span>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="intro">
+      <p class="eyebrow">MOA STUDIO · PRIVATE SESSION</p>
+      <h1>편한 시간을<br>골라주세요</h1>
+      <p class="intro-copy">나를 더 잘 알아가는 시간, 모아에서 기다릴게요.</p>
+    </div>
+
+    <div class="booking-layout">
+      <section class="panel schedule" aria-labelledby="schedule-heading">
+        <div class="panel-heading">
+          <div>
+            <p class="section-label">STEP 02</p>
+            <h2 id="schedule-heading">시간 선택</h2>
+          </div>
+          <span class="duration">60분</span>
+        </div>
+        <p class="section-copy">가능한 시간 중 하나를 선택해주세요.</p>
+
+        <div class="date-card">
+          <span class="date-icon" aria-hidden="true">18</span>
+          <div><span class="date-label">선택한 날짜</span><strong>12월 18일 금요일</strong></div>
+        </div>
+
+        <p class="time-label">예약 가능한 시간</p>
+        <div class="time-grid">
+          <span class="time-option is-selected" data-time="09:30">09:30</span>
+          <span class="time-option" data-time="10:30">10:30</span>
+          <span class="time-option" data-time="11:30">11:30</span>
+          <span class="time-option" data-time="14:00">14:00</span>
+        </div>
+        <p class="hint"><span aria-hidden="true">✦</span> 선택한 시간은 아래 예약 정보에 표시돼요.</p>
+      </section>
+
+      <section class="panel summary" aria-labelledby="summary-heading">
+        <p class="section-label">YOUR APPOINTMENT</p>
+        <h2 id="summary-heading">예약 확인</h2>
+        <p class="section-copy">방문 전에 예약 정보를 확인해주세요.</p>
+        <div class="summary-rule"></div>
+        <dl class="details">
+          <div><dt>상담</dt><dd>퍼스널 컬러 상담</dd></div>
+          <div><dt>날짜</dt><dd>12월 18일 금요일</dd></div>
+          <div><dt>예약 시간</dt><dd id="selected-time">09:30</dd></div>
+          <div><dt>소요 시간</dt><dd>60분</dd></div>
+          <div><dt>담당자</dt><dd>지민</dd></div>
+          <div><dt>장소</dt><dd>홍대 스튜디오</dd></div>
+        </dl>
+        <div class="summary-note">예약하신 시간에 맞춰 스튜디오로 방문해주세요.</div>
+      </section>
+    </div>
+    <p class="footer-note">MOA STUDIO · YOUR TIME, YOUR COLOR</p>
+  </main>
+</body>
+</html>
