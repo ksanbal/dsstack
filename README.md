@@ -1,1 +1,59 @@
 # dsstack
+
+Design System Stack gives a coding agent a way to build, use and check a project’s design system. Keep the design tool and workflow you already use. Give the agent the actual artifact and the approved rules it should apply.
+
+For example, ask **“Check the transferred checkout button against our approved tokens. Keep the HTML unchanged.”** Use the `lint` skill for rule compliance and `review` for visual judgments. A matching screenshot can establish appearance in the captured state. Verifying a token binding requires inspecting the destination property.
+
+Start with [the skill guide](skills/help/SKILL.md) to choose among the 17 skills. [Design mode](skills/design-mode/SKILL.md) provides the shared principles and completion criteria. [Setup](skills/setup/SKILL.md) records optional role, model, effort and project preferences. Runtime support determines which preferences can take effect. The workflow instructions are Markdown. The JSON manifests handle installation.
+
+## Install from a checkout
+
+Run these commands from the root of your dsstack checkout. Each client uses the same `skills/` directory.
+
+### Claude Code
+
+```sh
+claude plugin marketplace add "$(pwd)"
+claude plugin install dsstack@dsstack
+```
+
+Start a new Claude Code session and invoke a skill such as `/dsstack:help`.
+
+### Codex
+
+```sh
+codex plugin marketplace add "$(pwd)"
+codex plugin add dsstack@dsstack
+```
+
+Start a new Codex session and invoke a skill such as `$dsstack:help`. To refresh an installation from this checkout, run `codex plugin add dsstack@dsstack` again.
+
+### Cursor
+
+Copy the plugin into Cursor's local plugin directory:
+
+```sh
+mkdir -p ~/.cursor/plugins/local/dsstack
+cp -R plugin.json skills ~/.cursor/plugins/local/dsstack/
+```
+
+Restart Cursor or run **Developer: Reload Window**. The local plugin contains its own copy of the skills. Copy them again after changing this checkout. The copy does not remove skills deleted from the checkout. Loading the plugin in a signed-in Cursor session has not yet been verified.
+
+For one CLI session, load the checkout directly instead:
+
+```sh
+cursor-agent --plugin-dir "$(pwd)"
+```
+
+After publishing this repository, Claude Code and Codex can use `ksanbal/dsstack` as the marketplace source instead of the local path. For Cursor, you can clone the published repository into a new local plugin directory:
+
+```sh
+mkdir -p ~/.cursor/plugins/local
+git clone https://github.com/ksanbal/dsstack.git ~/.cursor/plugins/local/dsstack
+```
+
+When releasing an update, change the version in `plugin.json`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json` together.
+
+## Verification
+
+[Verification results](evals/verification.md) record which clients loaded the plugin and which produced a model response. [Reproduce the checkout checks](evals/checkout/README.md) to exercise a broken binding, its repair, a screenshot-only handoff and component reuse. The installed [eval cases](skills/eval/cases.md) cover additional workflows.

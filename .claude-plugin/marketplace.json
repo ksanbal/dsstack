@@ -1,0 +1,13 @@
+{
+  "name": "dsstack",
+  "owner": { "name": "ksanbal" },
+  "description": "Design system skills for coding agents.",
+  "plugins": [
+    {
+      "name": "dsstack",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Design system skills for coding agents."
+    }
+  ]
+}
