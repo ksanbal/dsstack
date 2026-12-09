@@ -17,6 +17,17 @@ codex plugin add dsstack@dsstack
 
 Start a new Codex session and enter `$dsstack:help` to see the available skills. To check your installation in the terminal, run `codex plugin list --marketplace dsstack`.
 
+## Install in the Grok Build TUI
+
+Run these commands to trust and install dsstack from GitHub, then inspect the installed plugin:
+
+```sh
+grok plugin install ksanbal/dsstack --trust
+grok plugin details dsstack
+```
+
+With Grok Build TUI 2.0.15, `grok inspect --json` reported dsstack 0.1.0 enabled with 17 skills in a fresh profile. Installation and skill invocation in **Grok Bot** are unverified. See [Grok Bot’s skill management guide](https://docs.grok.com/grok-bot/skills-routines-and-automations) for its **Connect apps** and **Private skills** controls.
+
 ## Install from a checkout
 
 Run these commands from the root of your dsstack checkout. Each client uses the same `skills/` directory.
