@@ -6,6 +6,17 @@ For example, ask **“Check the transferred checkout button against our approved
 
 Start with [the skill guide](skills/help/SKILL.md) to choose among the 17 skills. [Design mode](skills/design-mode/SKILL.md) provides the shared principles and completion criteria. [Setup](skills/setup/SKILL.md) records optional role, model, effort and project preferences. Runtime support determines which preferences can take effect. The workflow instructions are Markdown. The JSON manifests handle installation.
 
+## Install in Codex
+
+Run these commands from any directory with the Codex CLI:
+
+```sh
+codex plugin marketplace add ksanbal/dsstack
+codex plugin add dsstack@dsstack
+```
+
+Start a new Codex session and enter `$dsstack:help` to see the available skills. To check your installation in the terminal, run `codex plugin list --marketplace dsstack`.
+
 ## Install from a checkout
 
 Run these commands from the root of your dsstack checkout. Each client uses the same `skills/` directory.
@@ -45,7 +56,7 @@ For one CLI session, load the checkout directly instead:
 cursor-agent --plugin-dir "$(pwd)"
 ```
 
-After publishing this repository, Claude Code and Codex can use `ksanbal/dsstack` as the marketplace source instead of the local path. For Cursor, you can clone the published repository into a new local plugin directory:
+For Cursor, you can also clone the repository into a new local plugin directory:
 
 ```sh
 mkdir -p ~/.cursor/plugins/local
