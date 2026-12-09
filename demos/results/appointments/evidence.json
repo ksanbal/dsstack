@@ -42,11 +42,11 @@
     "index.html 320x900": {
       "before_size": [
         320,
-        1298
+        1171
       ],
       "after_size": [
         320,
-        1298
+        1171
       ],
       "changed_pixels": 0,
       "diff_bounds": null
@@ -63,5 +63,6 @@
       "changed_pixels": 0,
       "diff_bounds": null
     }
-  }
+  },
+  "presentation_recheck": "Decorative labels removed from both retained projects after the Codex session. Browser observations and screenshot comparison refreshed."
 }
