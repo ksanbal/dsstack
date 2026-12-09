@@ -1,6 +1,6 @@
 # dsstack 데모 프로젝트
 
-[실행 결과와 완성된 데모 열기](RESULTS.md)
+[로컬 HTML·SVG 데모 검증 결과](RESULTS.md) · [Figma에서 iOS 27·Material 3·shadcn 키컬러 검증](figma-brand/README.md)
 
 각 `project/`는 작업을 시작하기 전의 프로젝트입니다. 요청문과 검사기는 바깥에 두어 에이전트가 검증 정답을 읽지 않고 작업하도록 했습니다. HTML과 SVG는 별도 서버 없이 브라우저로 열 수 있습니다.
 
