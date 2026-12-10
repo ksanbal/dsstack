@@ -81,3 +81,7 @@ When releasing an update, change the version in `plugin.json`, `.claude-plugin/p
 [Verification results](evals/verification.md) record which clients loaded the plugin and which produced a model response. [Reproduce the checkout checks](evals/checkout/README.md) to exercise a broken binding, its repair, a screenshot-only handoff and component reuse. The installed [eval cases](skills/eval/cases.md) cover additional workflows.
 
 [Four runnable demo projects and Codex results](demos/RESULTS.md) cover system creation, token migration, keyboard interaction and a read-only SVG audit.
+
+## License
+
+Original material in this repository is available under the [MIT License](LICENSE). Third-party demo assets, including design-system components shown in the [Figma demo](demos/figma-brand/README.md), remain subject to their respective owners' terms.
