@@ -17,6 +17,17 @@ codex plugin add dsstack@dsstack
 
 Start a new Codex session and enter `$dsstack:help` to see the available skills. To check your installation in the terminal, run `codex plugin list --marketplace dsstack`.
 
+## Install in Claude Code from GitHub
+
+Add the public GitHub repository as a plugin source and install dsstack:
+
+```sh
+claude plugin marketplace add https://github.com/ksanbal/dsstack.git
+claude plugin install dsstack@dsstack
+```
+
+Run `claude plugin list` to check that dsstack is enabled. In a new Claude Code session, enter `/dsstack:help` to see the available skills.
+
 ## Install in the Grok Build TUI
 
 Run these commands to trust and install dsstack from GitHub, then inspect the installed plugin:
