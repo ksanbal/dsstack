@@ -27,6 +27,6 @@ Pillow가 설치된 Python 환경에서 저장소 루트의 다음 명령을 실
 python3 demos/figma-brand/verify.py
 ```
 
-Figma에서 반복하려면 보드의 원본 파일을 복제한 뒤 `Brand palette` 컬렉션의 `teal`과 `mint`를 변경한다. 세 행에서 인스턴스가 연결된 원본과 배경·글자 변수 속성을 확인한다. 고정색 대조군만 배경 변경을 따르지 않아야 한다. 팔레트를 원래 값으로 복구한 뒤, Codex에서 `$dsstack:lint`와 해당 보드 링크로 감사를 요청한다.
+Figma에서 반복하려면 보드의 원본 파일을 복제한 뒤 `Brand palette` 컬렉션의 `teal`과 `mint`를 변경한다. 세 행에서 인스턴스가 연결된 원본과 배경·글자 변수 속성을 확인한다. 고정색 대조군만 배경 변경을 따르지 않아야 한다. 팔레트를 원래 값으로 복구한 뒤, Codex에서 `$dsstack:sanbal-lint`와 해당 보드 링크로 감사를 요청한다.
 
 이 검증은 파일 안에서 인스턴스에 적용한 프로젝트 테마와 활성 버튼 기본 상태를 다룬다. 라이브러리 원본 전체의 재테마, 모든 상호작용 상태, iOS·Android·브라우저 런타임은 범위 밖이다. 공식 디자인 자료와 역할 정의는 [Apple Design Resources](https://developer.apple.com/design/resources/), [Material 색상 역할](https://m3.material.io/styles/color/the-color-system/), [shadcn 테마](https://ui.shadcn.com/docs/theming), [shadcn의 Figma 커뮤니티 키트 안내](https://ui.shadcn.com/docs/figma)에서 확인할 수 있다.

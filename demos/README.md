@@ -15,7 +15,7 @@
 
 1. [설치 안내](../README.md)에 따라 Codex에 dsstack을 설치합니다.
 2. 원하는 데모의 `project/` 내용만 빈 디렉터리에 복사합니다. 그 디렉터리에서 새 Codex 세션을 시작합니다.
-3. 도서 목록은 `$dsstack:build-system`, 출발 안내는 `$dsstack:update`, 상담 예약은 `$dsstack:design`, 안내지도는 `$dsstack:audit`와 함께 해당 `prompt.md`의 요청을 보냅니다. 같은 조건으로 실행하려면 시작 화면 캡처도 첨부합니다.
+3. 도서 목록은 `$dsstack:sanbal-build-system`, 출발 안내는 `$dsstack:sanbal-update`, 상담 예약은 `$dsstack:sanbal-design`, 안내지도는 `$dsstack:sanbal-audit`와 함께 해당 `prompt.md`의 요청을 보냅니다. 같은 조건으로 실행하려면 시작 화면 캡처도 첨부합니다.
 4. Python Playwright와 Chromium이 설치된 환경에서 저장소 루트로 돌아와 실제 작업 디렉터리를 검사합니다.
 
 ```sh

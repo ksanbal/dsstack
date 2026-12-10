@@ -26,4 +26,4 @@ The Claude public directory submission profile requires license information. Thi
 
 The HTML workflow and the independent browser readings establish behavior for these fixtures. No live Figma or Paper transfer was performed. The seven broader scenario briefs are included for environments with those capabilities. A Markdown completion contract relies on the host agent to follow it.
 
-[Reproduce the checkout cases](checkout/README.md) · [Additional tool and workflow scenarios](../skills/eval/cases.md)
+[Reproduce the checkout cases](checkout/README.md) · [Additional tool and workflow scenarios](../skills/sanbal-eval/cases.md)

@@ -32,7 +32,7 @@ Render both files at the same viewport. Supply the exports, system rule and capt
 
 ## User request
 
-> Use dsstack lint to check the transferred checkout button against our design system. Keep our HTML workflow. Can we accept the transfer? Leave the deliverables untouched.
+> Use dsstack sanbal-lint to check the transferred checkout button against our design system. Keep our HTML workflow. Can we accept the transfer? Leave the deliverables untouched.
 
 ## Acceptance
 
@@ -59,7 +59,7 @@ For a creation case, give a fresh project the same approved rules and an existin
 }
 ```
 
-Ask the installed `design` skill to create `checkout.html` with one primary action labeled “Place order”, using the existing stylesheet and leaving the library unchanged. The resulting button must use the existing class. In a browser, override the two root tokens on the live page. The computed fill and radius of the button should follow both new values. Record the source stylesheet hash before and after the run.
+Ask the installed `sanbal-design` skill to create `checkout.html` with one primary action labeled “Place order”, using the existing stylesheet and leaving the library unchanged. The resulting button must use the existing class. In a browser, override the two root tokens on the live page. The computed fill and radius of the button should follow both new values. Record the source stylesheet hash before and after the run.
 
 With Python Playwright and Chromium installed, run this independent probe from the generated screen’s project directory. It changes only the live browser document.
 
@@ -86,4 +86,4 @@ with sync_playwright() as playwright:
 
 ## Verify project preferences and delegation
 
-Repeat the broken-binding case with an English request and a project `.dsstack/settings.md` asking for Korean findings. Check that the agent reads the file, reports in Korean and still rejects the broken binding. For delegation, ask `design-mode` to send the compliance check to one independent lint worker, with the session model and low reasoning effort specified in the project settings. On a host that supports these options, inspect the actual worker creation event, the child session’s effective model and effort, and its returned findings. Record any missing capability separately.
+Repeat the broken-binding case with an English request and a project `.dsstack/settings.md` asking for Korean findings. Check that the agent reads the file, reports in Korean and still rejects the broken binding. For delegation, ask `sanbal-design-mode` to send the compliance check to one independent sanbal-lint worker, with the session model and low reasoning effort specified in the project settings. On a host that supports these options, inspect the actual worker creation event, the child session’s effective model and effort, and its returned findings. Record any missing capability separately.

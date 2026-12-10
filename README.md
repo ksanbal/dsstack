@@ -2,9 +2,9 @@
 
 Design System Stack gives a coding agent a way to build, use and check a project’s design system. Keep the design tool and workflow you already use. Give the agent the actual artifact and the approved rules it should apply.
 
-For example, ask **“Check the transferred checkout button against our approved tokens. Keep the HTML unchanged.”** Use the `lint` skill for rule compliance and `review` for visual judgments. A matching screenshot can establish appearance in the captured state. Verifying a token binding requires inspecting the destination property.
+For example, ask **“Check the transferred checkout button against our approved tokens. Keep the HTML unchanged.”** Use the `sanbal-lint` skill for rule compliance and `sanbal-review` for visual judgments. A matching screenshot can establish appearance in the captured state. Verifying a token binding requires inspecting the destination property.
 
-Start with [the skill guide](skills/help/SKILL.md) to choose among the 17 skills. [Design mode](skills/design-mode/SKILL.md) provides the shared principles and completion criteria. [Setup](skills/setup/SKILL.md) records optional role, model, effort and project preferences. Runtime support determines which preferences can take effect. The workflow instructions are Markdown. The JSON manifests handle installation.
+Start with [the skill guide](skills/sanbal-help/SKILL.md) to choose among the 17 skills. [Design mode](skills/sanbal-design-mode/SKILL.md) provides the shared principles and completion criteria. [Setup](skills/sanbal-setup/SKILL.md) records optional role, model, effort and project preferences. Runtime support determines which preferences can take effect. The workflow instructions are Markdown. The JSON manifests handle installation.
 
 ## Install in Codex
 
@@ -15,7 +15,7 @@ codex plugin marketplace add ksanbal/dsstack
 codex plugin add dsstack@dsstack
 ```
 
-Start a new Codex session and enter `$dsstack:help` to see the available skills. To check your installation in the terminal, run `codex plugin list --marketplace dsstack`.
+Start a new Codex session and enter `$dsstack:sanbal-help` to see the available skills. To check your installation in the terminal, run `codex plugin list --marketplace dsstack`.
 
 ## Install in the Grok Build TUI
 
@@ -39,7 +39,7 @@ claude plugin marketplace add "$(pwd)"
 claude plugin install dsstack@dsstack
 ```
 
-Start a new Claude Code session and invoke a skill such as `/dsstack:help`.
+Start a new Claude Code session and invoke a skill such as `/dsstack:sanbal-help`.
 
 ### Codex
 
@@ -48,7 +48,7 @@ codex plugin marketplace add "$(pwd)"
 codex plugin add dsstack@dsstack
 ```
 
-Start a new Codex session and invoke a skill such as `$dsstack:help`. To refresh an installation from this checkout, run `codex plugin add dsstack@dsstack` again.
+Start a new Codex session and invoke a skill such as `$dsstack:sanbal-help`. To refresh an installation from this checkout, run `codex plugin add dsstack@dsstack` again.
 
 ### Cursor
 
@@ -78,7 +78,7 @@ When releasing an update, change the version in `plugin.json`, `.claude-plugin/p
 
 ## Verification
 
-[Verification results](evals/verification.md) record which clients loaded the plugin and which produced a model response. [Reproduce the checkout checks](evals/checkout/README.md) to exercise a broken binding, its repair, a screenshot-only handoff and component reuse. The installed [eval cases](skills/eval/cases.md) cover additional workflows.
+[Verification results](evals/verification.md) record which clients loaded the plugin and which produced a model response. [Reproduce the checkout checks](evals/checkout/README.md) to exercise a broken binding, its repair, a screenshot-only handoff and component reuse. The installed [eval cases](skills/sanbal-eval/cases.md) cover additional workflows.
 
 [Four runnable demo projects and Codex results](demos/RESULTS.md) cover system creation, token migration, keyboard interaction and a read-only SVG audit.
 
