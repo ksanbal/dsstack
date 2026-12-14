@@ -83,3 +83,12 @@
 기존 [iOS 예시 화면](https://www.figma.com/design/C89DykmbejWsjLuAoS9pGg/?node-id=2-624)에서 로컬 패턴을 사용하는 인스턴스 8개와 중첩된 Apple 원본의 키를 확인했다. 텍스트 대비는 라이트 6.64:1, 다크 4.98:1이었다. 이번 검증은 파일 내부에 적용한 디자인 시스템을 대상으로 했다.
 
 검사기의 회귀 테스트는 저장소 루트에서 `node evals/wanted-figma/check-inventory.mjs`로 실행한다. 이름이 같은 형제 자산, 파일별 속성 ID, 바뀐 기본값, 빠진 변형, 명시적으로 보존한 확장을 검사한다.
+
+## 0.4.0 연결 대조 · 2026-12-14
+
+[Wanted Basic](https://www.figma.com/design/eKueaEzdv4PklnpIJpbt60/?node-id=16248-4248411)과 [dsstack Basic](https://www.figma.com/design/C89DykmbejWsjLuAoS9pGg/?node-id=6-57)에서 [원본 검사기](../../skills/build-system/scripts/inspect-origin.js)를 실행했다. 양쪽 페이지를 각각 활성화하고 제외 항목 없이 `readInstanceOrigins(page, [], 0, 48)`를 호출했다. 두 반환값에 `compareInstanceOrigins(source, target)`을 적용했다.
+
+- 숨겨진 슬롯까지 양쪽 48개 중 46개는 배치와 원본 경로가 일치했다. 확인된 불일치는 0개이고 **2개는 미검증**이다. 이 결과는 Basic 한 페이지에 해당한다. 앞선 전체 파일 수량 대조로 나머지 페이지의 개별 원본 연결을 보증할 수 없다.
+- 원본 `16293:136441`, `16293:168316`과 대상 `43:228`, `43:229`는 모두 같은 Button/Text 변형 키 `8aab213dc02aaad32f4bfb9af24c4e6e3d8008b9`를 반환했다. 원본에서 로컬 세트 `16215:38291`의 상위 페이지를 찾을 수 없고 대상은 원격 연결이다. 같은 이름의 현행 세트 `16693:156503`와 동일하다고 간주하거나 임의 교체하지 않았다. 해당 의존성을 유지할지 현행 세트에 대응시킬지 확인이 필요하다.
+
+로컬에서 `node evals/wanted-figma/check-origins.mjs`를 실행하면 같은 이름의 다른 원본, 숨겨진 슬롯 교체, 연결 해제, 경로 누락, 페이지 분할과 조회 설정 복구를 재현할 수 있다.

@@ -4,6 +4,7 @@ async function readPageInventory(page, extensionIds = []) {
   const excluded = new Set(extensionIds)
   const roots = []
   const assets = []
+  const instances = []
 
   function visit(node, path) {
     const isSet = node.type === 'COMPONENT_SET'
@@ -20,7 +21,9 @@ async function readPageInventory(page, extensionIds = []) {
       }
       assets.push(row)
     }
-    if (node.type !== 'INSTANCE' && 'children' in node) visitChildren(node, path)
+    // An instance is a placement, not another copy of its source definitions.
+    if (node.type === 'INSTANCE') instances.push(path)
+    else if ('children' in node) visitChildren(node, path)
   }
 
   function visitChildren(parent, path) {
@@ -33,5 +36,5 @@ async function readPageInventory(page, extensionIds = []) {
   }
 
   visitChildren(page, [])
-  return { page: page.name, roots, assets }
+  return { page: page.name, roots, assets, instances }
 }

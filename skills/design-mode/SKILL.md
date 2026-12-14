@@ -9,7 +9,8 @@ Apply the user's intent, the project's approved design rules, and the applicable
 
 ## Shared rules
 
-- At runtime, read the optional project `.dsstack/settings.md` if present and any applicable user-designated configuration. Honor available preferences; explicit user instructions take precedence.
+- At runtime, read the optional project `.dsstack/settings.md` if present and any applicable user-designated configuration. Honor supported preferences. Explicit user instructions take precedence. Treat configured destinations as context.
+- Identify the deliverable and authorized targets before writing. Research and reviews return findings. Documentation changes only the requested guide. Creating or changing assets, publishing to an audience, and accepting updates in other files each need authorization for that action. Never infer it from edit access, a reference, a handoff or another skill. Continue authorized work without asking again.
 - Understand the requested artifact, audience, scope, and constraints. Preserve the user's chosen tools and methods unless they conflict with an applicable rule. Explain any necessary constraint.
 - Identify the authoritative design system and its approved rules before claiming compliance. Use an existing system in its current form. Do not invent rules or require a particular file format.
 - Check existing assets before creating replacements. Reuse suitable assets and approved semantic tokens when available. Record why a new asset is needed.
@@ -37,6 +38,7 @@ Use [capability discovery](references/capability-discovery.md) to identify what 
 ## Optional playbooks
 
 - [Build a system](playbooks/bootstrap.md)
+- [Build and verify a Figma library](playbooks/figma-library.md)
 - [Adopt a system](playbooks/adopt.md)
 - [Design](playbooks/design.md)
 - [Explore alternatives](playbooks/explore.md)

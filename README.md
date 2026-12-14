@@ -2,7 +2,18 @@
 
 Design System Stack gives a coding agent a way to build, use and check a project’s design system. Keep the design tool and workflow you already use. Give the agent the actual artifact and the approved rules it should apply.
 
-For example, ask **“Check the transferred checkout button against our approved tokens. Keep the HTML unchanged.”** Use the `lint` skill for rule compliance and `review` for visual judgments. A matching screenshot can establish appearance in the captured state. Verifying a token binding requires inspecting the destination property.
+## Choose the outcome
+
+| Task | Example request | Evidence to expect |
+| --- | --- | --- |
+| Research | “Find our button rules and document them in the existing guide.” | Sources, approved rules and proposals. Only the requested guide changes. |
+| Build | “Extend our existing button family with the approved disabled state.” | Existing identities, editable choices, a guide and a linked use. Repeating the task preserves overrides. |
+| Design | “Use the library in this handoff to create a checkout card.” | A rendered screen with the canonical asset, variant and bindings. |
+| Lint | “Check the transferred button against our approved tokens. Leave the HTML unchanged.” | The exact property, expected token and actual reference. A matching screenshot establishes appearance only. |
+| Review | “Review the narrow layout and keyboard focus.” | Located observations, their effect on users and any untested states. |
+| Update | “Rename this semantic token and preserve existing consumers.” | Affected uses, compatibility and before/after checks on the same consumers. |
+
+Name the skill explicitly when reproducibility matters. The host controls automatic selection. A configured library helps dsstack locate assets. Publishing and accepting updates require authorization for those actions. See the [example project handoff](evals/ios-glass/project.md).
 
 Start with [the skill guide](skills/help/SKILL.md) to choose among the 17 skills. [Design mode](skills/design-mode/SKILL.md) provides the shared principles and completion criteria. [Setup](skills/setup/SKILL.md) records optional role, model, effort and project preferences. Runtime support determines which preferences can take effect. The workflow instructions are Markdown. The JSON manifests handle installation.
 
@@ -90,6 +101,14 @@ git clone https://github.com/ksanbal/dsstack.git ~/.cursor/plugins/local/dsstack
 When releasing an update, change the version in `plugin.json`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json` together.
 
 ## Verification
+
+Run the offline package and Figma fixture checks from this checkout with Node.js (tested with 24.13.0). They need no additional dependencies or Figma account.
+
+```sh
+node --test evals/check-package.mjs evals/*/check-*.mjs
+```
+
+These tests cover installation metadata, skill links, missing or incorrect sources, hidden slots, material visibility and cleanup. [Verification results](evals/verification.md) separate fixture tests, actual host runs and live file checks.
 
 For a multi-source system, try **“Use the iOS 27 Kit for Liquid Glass controls, follow Apple HIG, and document each project component at the level of the Wanted Design System.”** dsstack assigns a role to each source and tests the resulting components on a product screen. [Live Figma case and verification](evals/ios-glass/README.md).
 

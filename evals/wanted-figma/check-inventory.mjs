@@ -35,4 +35,11 @@ assert.notDeepEqual(await readInventory(target), reference)
 assert.deepEqual(await readInventory(target, ['extension']), reference)
 target.children[1].children.length = 0
 assert.notDeepEqual(await readInventory(target, ['extension']), reference)
+
+const guide = { type: 'FRAME', name: 'Guide', children: [{ type: 'INSTANCE', name: 'Action', children: [] }] }
+const nested = fixture('10')
+nested.children.push(guide)
+const attached = await readInventory(nested)
+guide.children[0].type = 'FRAME'
+assert.notDeepEqual(await readInventory(nested), attached, 'a detached guide must change the inventory')
 console.log('Page inventory checks passed.')

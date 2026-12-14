@@ -9,7 +9,7 @@ Apply [design mode](../design-mode/SKILL.md), the [design contract](../design-mo
 
 Use the existing system and reusable assets when they satisfy the request. Preserve approved semantic roles and component behavior as well as the intended appearance. If an existing asset cannot meet the need, record the reason for a new or changed asset. Do not silently change system rules or work outside the requested scope.
 
-In Figma, resolve the project's library from its existing handoff or enabled libraries. Search Assets, insert the approved component and set its exposed properties. Follow [consumer verification](../design-mode/playbooks/figma-library.md#verify-reuse) to check the instance's original family and required bindings in the resulting screen.
+In Figma, resolve the project's library from its existing handoff or enabled libraries. Insert the approved component using Assets or an equivalent supported method and set its exposed properties. Check the original family, variant and required bindings in the resulting screen. Insertion by ID leaves discovery by name unverified. See [consumer verification](../design-mode/playbooks/figma-library.md#verify-reuse).
 
 When several libraries are available, resolve the role and platform through the project's canonical asset index. Carry its placement, material and accessibility rules into the composition and verify the chosen state on the actual screen.
 

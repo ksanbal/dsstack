@@ -21,6 +21,8 @@ Codex에 설치한 dsstack 0.1.0의 `lint`는 Figma 메타데이터와 변수 �
 
 ## 재현
 
+2026-12-14에 0.4.0의 [원본 검사기](../../skills/build-system/scripts/inspect-origin.js)와 [채우기 검사기](../../skills/build-system/scripts/inspect-material.js)를 기존 보드에서 읽기 전용으로 실행했다. 저장한 변형 키를 기준으로 `inspectOrigin(instanceId, mainKey, true)`가 9개 모두 통과했다. 시스템별 라이트 정상 표본의 의미 변수 ID를 기준으로 실제 배경과 글자 레이어에 `hasOpaqueBoundFill`을 적용했다. 글자 9개와 배경 6개는 통과했고 배경을 고정한 `1:666`, `1:690`, `1:709`만 실패했다. 이번 실행에서 팔레트를 변경하지 않았다.
+
 Pillow가 설치된 Python 환경에서 저장소 루트의 다음 명령을 실행한다. 저장된 Figma 원본 키, 의미 역할, 글자 대비, 실제 픽셀 및 복구 기록을 검사한다.
 
 ```sh

@@ -13,6 +13,8 @@ Prefer original, authoritative evidence for factual claims and check the relevan
 
 Report the finding, its source and context, the decision it supports, and any material uncertainty. If the needed evidence is unavailable, identify the gap and limit the recommendation to what the evidence supports.
 
-When research is part of building or documenting the project's system, use its designated Figma library destination if one exists. Carry each adopted decision and its source into [build-system](../build-system/SKILL.md) and continue through library creation and reuse checks. For an explicitly research-only or read-only request, report the findings and proposed inventory.
+For research, return the findings and proposed inventory. If asked to document them, update only the requested documentation. A configured design file or library is a source of context. Leave its assets, consumers, publication state and project settings untouched.
 
-When a user supplies several references, state the role of each before extracting a catalog. For a reference supplied for its documentation quality, extract how it explains decisions, states and examples. Derive the project's controls and materials from the product requirements and the designated platform kit.
+When the request also includes building or changing the system, carry each adopted decision and its source into [build-system](../build-system/SKILL.md) or [update](../update/SKILL.md) within the authorized destination and scope. Keep proposals separate from approved changes.
+
+When a user supplies several references, state the role of each before extracting a catalog. For a reference supplied for its documentation quality, extract how it explains decisions, states and examples. Derive the project's controls and materials from the product requirements and any designated platform kit.
