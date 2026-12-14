@@ -1,11 +1,15 @@
 ---
 name: build-system
-description: Create or extend a visual design system for a product, including its reusable design rules and assets. Use for design systems rather than software build tooling.
+description: Create or extend a product design system. For Figma libraries, turn research into documented variables, styles, component sets, and assets that designers can find and insert.
 ---
 
 # Build a design system
 
 Apply [design mode](../design-mode/SKILL.md) and the [system contract](../design-mode/contracts/system.md). Use the project's existing source of truth and assets when they satisfy the need.
+
+For a Figma destination, follow [Build and verify a Figma library](../design-mode/playbooks/figma-library.md). A full library request includes populated guidance, editable assets and proof of reuse. For a narrower request, apply the checks for the requested deliverables.
+
+Assign each input its requested role before choosing components: platform guidance governs behavior, a kit supplies editable controls and materials, and a documentation reference can supply organization and depth. When the request combines those roles, follow [project system synthesis](../design-mode/playbooks/figma-library.md#synthesize-a-project-system). Use the full [reference matching checks](../design-mode/playbooks/figma-library.md#when-the-user-requests-the-same-structure-and-elements) only for an explicit requirement to reproduce the reference inventory.
 
 Define rules that the requested products can actually use. Give each token a clear role, value or reference, and applicable modes or contexts. If semantic tokens resolve through other tokens, preserve the relationship and verify the resolved result. Specify reusable components with the variants, states, behavior, and accessibility requirements that matter to their use. Cover type, color, spacing, and motion only as needed for the scope.
 

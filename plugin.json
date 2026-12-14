@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dsstack",
-  "version": "0.1.1",
+  "version": "0.3.0",
   "author": { "name": "ksanbal" },
   "description": "Design system skills for coding agents.",
   "license": "MIT"

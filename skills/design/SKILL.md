@@ -9,6 +9,10 @@ Apply [design mode](../design-mode/SKILL.md), the [design contract](../design-mo
 
 Use the existing system and reusable assets when they satisfy the request. Preserve approved semantic roles and component behavior as well as the intended appearance. If an existing asset cannot meet the need, record the reason for a new or changed asset. Do not silently change system rules or work outside the requested scope.
 
+In Figma, resolve the project's library from its existing handoff or enabled libraries. Search Assets, insert the approved component and set its exposed properties. Follow [consumer verification](../design-mode/playbooks/figma-library.md#verify-reuse) to check the instance's original family and required bindings in the resulting screen.
+
+When several libraries are available, resolve the role and platform through the project's canonical asset index. Carry its placement, material and accessibility rules into the composition and verify the chosen state on the actual screen.
+
 Design for the relevant content, users, and states. Consider hierarchy, readability, spacing, responsive behavior, and accessibility in the contexts the result must support. Include empty, loading, error, focus, or disabled states when they are relevant to the requested experience. Avoid treating a single ideal state as evidence for all states.
 
 Inspect the actual rendered result and check it against the intent and applicable rules. If work moves between media or tools, verify both visual fidelity and the design-system relationships the destination must retain. Identify the final artifact, supporting evidence, and any unverified states or constraints. If no system can be established or inspected, disclose that system conformance is unverified and distinguish exploration from an approved design.

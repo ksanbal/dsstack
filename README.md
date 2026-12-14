@@ -6,6 +6,8 @@ For example, ask **“Check the transferred checkout button against our approved
 
 Start with [the skill guide](skills/help/SKILL.md) to choose among the 17 skills. [Design mode](skills/design-mode/SKILL.md) provides the shared principles and completion criteria. [Setup](skills/setup/SKILL.md) records optional role, model, effort and project preferences. Runtime support determines which preferences can take effect. The workflow instructions are Markdown. The JSON manifests handle installation.
 
+For a Figma library, try **“Use this reference and our product requirements to build our Figma design system. Document the rules, register the components in Assets, and verify reuse in our next design file.”** Supply the reference and destination. The [Figma library workflow](skills/design-mode/playbooks/figma-library.md) covers foundations, component sources, illustrated usage guides, product examples, and separate checks for local and published assets. [End-to-end evaluation brief](skills/eval/cases.md#research-to-figma-assets-to-a-fresh-design-session).
+
 ## Install in Codex
 
 Run these commands from any directory with the Codex CLI:
@@ -89,9 +91,13 @@ When releasing an update, change the version in `plugin.json`, `.claude-plugin/p
 
 ## Verification
 
+For a multi-source system, try **“Use the iOS 27 Kit for Liquid Glass controls, follow Apple HIG, and document each project component at the level of the Wanted Design System.”** dsstack assigns a role to each source and tests the resulting components on a product screen. [Live Figma case and verification](evals/ios-glass/README.md).
+
 [Verification results](evals/verification.md) record which clients loaded the plugin and which produced a model response. [Reproduce the checkout checks](evals/checkout/README.md) to exercise a broken binding, its repair, a screenshot-only handoff and component reuse. The installed [eval cases](skills/eval/cases.md) cover additional workflows.
 
 [Four runnable demo projects and Codex results](demos/RESULTS.md) cover system creation, token migration, keyboard interaction and a read-only SVG audit.
+
+The [Wanted Figma reference audit](evals/wanted-figma/README.md) includes a complete source inventory and live checks of the instance-origin example.
 
 ## License
 

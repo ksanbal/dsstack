@@ -11,4 +11,6 @@ Identify the existing source of truth and the affected tokens, components, varia
 
 Verify the actual changed definitions and affected artifacts that can be inspected. Check semantic bindings, resolved values, and relevant states where the change can affect them. Confirm that rendered results still meet applicable rules when the update reaches a design. A changed definition is not evidence that every consumer has adopted it.
 
+For a Figma library, update existing definitions in place and refresh the affected guidance and specimens. Verify [publication and adoption](../design-mode/playbooks/figma-library.md#verify-reuse) separately, including whether existing consumer instances retain their source, intended overrides and new values after the update is accepted.
+
 Report the approved change, the locations and consumers updated, evidence of the resulting behavior, and any remaining migration or verification gaps. Distinguish proposed changes from changes actually applied.
